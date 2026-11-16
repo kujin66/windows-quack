@@ -45,9 +45,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {os: ubuntu-24.04, architecture: x64, python: '3.12'}
-          - {os: windows-latest, architecture: x64, python: '3.12'}
-          - {os: windows-11-arm, architecture: arm64, python: '3.13'}
+          - {os: ubuntu-24.04, architecture: x64, python: '3.13.17'}
+          - {os: windows-latest, architecture: x64, python: '3.13.17'}
+          - {os: windows-11-arm, architecture: arm64, python: '3.13.17'}
     steps:
       - uses: actions/checkout@v6
         with:

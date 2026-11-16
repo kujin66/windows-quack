@@ -14,9 +14,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {os: ubuntu-latest, architecture: x64, python: '3.12'}
-          - {os: windows-latest, architecture: x64, python: '3.12'}
-          - {os: windows-11-arm, architecture: arm64, python: '3.13'}
+          - {os: ubuntu-latest, architecture: x64, python: '3.13.17'}
+          - {os: windows-latest, architecture: x64, python: '3.13.17'}
+          - {os: windows-11-arm, architecture: arm64, python: '3.13.17'}
     steps:
     - uses: actions/checkout@v6
 
@@ -64,7 +64,7 @@ jobs:
     steps:
     - uses: actions/setup-python@v6
       with:
-        python-version: '3.12'
+        python-version: '3.13.17'
 
     # All platforms validate the universal wheel; publish one copy with the sdist.
     - uses: actions/download-artifact@v5
