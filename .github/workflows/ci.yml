@@ -80,8 +80,9 @@ jobs:
           assert platform.endswith(expected), platform
       - name: Build and validate wheel
         run: |
-          python -m pip install build pytest
+          python -m pip install build pytest twine
           python -m build
+          python -m twine check dist/*
           python -m pytest --confcutdir=tests/packaging tests/packaging -q
       - uses: actions/upload-artifact@v4
         with:
